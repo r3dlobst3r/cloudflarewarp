@@ -39,4 +39,4 @@
   watch="true"
 
 [experimental.localPlugins.cloudflarewarp]
-  moduleName = "github.com/saltyorg/cloudflarewarp"
+  moduleName = "github.com/r3dlobst3r/cloudflarewarp"

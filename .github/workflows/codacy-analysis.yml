@@ -40,4 +40,4 @@ jobs:
         uses: codecov/codecov-action@v5
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
-          slug: saltyorg/cloudflarewarp
+          slug: r3dlobst3r/cloudflarewarp

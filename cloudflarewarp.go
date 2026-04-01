@@ -7,7 +7,7 @@ import (
 	"net"
 	"net/http"
 
-	"github.com/saltyorg/cloudflarewarp/ips"
+	"github.com/r3dlobst3r/cloudflarewarp/ips"
 )
 
 const (

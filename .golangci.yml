@@ -32,8 +32,8 @@ linters-settings:
           - $test
         allow:
           - $gostd
-          - github.com/saltyorg/cloudflarewarp
-          - github.com/saltyorg/cloudflarewarp/ips
+          - github.com/r3dlobst3r/cloudflarewarp
+          - github.com/r3dlobst3r/cloudflarewarp/ips
 
 
 linters:

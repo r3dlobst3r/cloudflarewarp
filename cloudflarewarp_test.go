@@ -6,7 +6,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	plugin "github.com/saltyorg/cloudflarewarp"
+	plugin "github.com/r3dlobst3r/cloudflarewarp"
 )
 
 func TestNew(t *testing.T) {

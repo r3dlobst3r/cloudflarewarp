@@ -1,6 +1,6 @@
 displayName: Real IP from Cloudflare Proxy/Tunnel
 type: middleware
-import: github.com/saltyorg/cloudflarewarp
+import: github.com/r3dlobst3r/cloudflarewarp
 iconPath: .assets/icon.png
 
 summary: get real IP and proto from Cloudflare Proxy/Tunnel

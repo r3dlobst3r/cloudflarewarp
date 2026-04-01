@@ -41,5 +41,5 @@
 [experimental]
   [experimental.plugins]
     [experimental.plugins.cloudflarewarp]
-      moduleName = "github.com/saltyorg/cloudflarewarp"
+      moduleName = "github.com/r3dlobst3r/cloudflarewarp"
       version = "v1.0.0"

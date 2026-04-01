@@ -38,6 +38,6 @@ services:
       - ./traefik-compose.toml:/etc/traefik/traefik.toml
       - ./logs:/var/logs/traefik
       - ./tempconfig:/etc/traefik/mconfig
-      - ../:/plugins-local/src/github.com/saltyorg/cloudflarewarp:ro
+      - ../:/plugins-local/src/github.com/r3dlobst3r/cloudflarewarp:ro
       - /var/run/docker.sock:/var/run/docker.sock:ro
       - /etc/localtime:/etc/localtime:ro
