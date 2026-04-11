@@ -1,11 +1,11 @@
 # Real IP from Cloudflare Proxy/Tunnel
 
-[![Code Coverage](https://codecov.io/gh/r3dlobst3r/cloudflarewarp/graph/badge.svg?token=O50I70GOYR)](https://codecov.io/gh/r3dlobst3r/cloudflarewarp)
-[![Code Analysis](https://github.com/r3dlobst3r/cloudflarewarp/actions/workflows/codeql-analysis.yml/badge.svg)](https://github.com/r3dlobst3r/cloudflarewarp/actions/workflows/codeql-analysis.yml)
-[![Codacy Security Scan](https://github.com/r3dlobst3r/cloudflarewarp/actions/workflows/codacy-analysis.yml/badge.svg)](https://github.com/r3dlobst3r/cloudflarewarp/actions/workflows/codacy-analysis.yml)
-[![Go Report Card](https://goreportcard.com/badge/github.com/r3dlobst3r/cloudflarewarp)](https://goreportcard.com/report/github.com/r3dlobst3r/cloudflarewarp)
-[![Build and Test Source](https://github.com/r3dlobst3r/cloudflarewarp/actions/workflows/buildAndTest.yml/badge.svg)](https://github.com/r3dlobst3r/cloudflarewarp/actions/workflows/buildAndTest.yml)
-[![Integration Test](https://github.com/r3dlobst3r/cloudflarewarp/actions/workflows/prodTest.yml/badge.svg)](https://github.com/r3dlobst3r/cloudflarewarp/actions/workflows/prodTest.yml)
+[![Code Coverage](https://codecov.io/gh/saltyorg/cloudflarewarp/graph/badge.svg?token=O50I70GOYR)](https://codecov.io/gh/saltyorg/cloudflarewarp)
+[![Code Analysis](https://github.com/saltyorg/cloudflarewarp/actions/workflows/codeql-analysis.yml/badge.svg)](https://github.com/saltyorg/cloudflarewarp/actions/workflows/codeql-analysis.yml)
+[![Codacy Security Scan](https://github.com/saltyorg/cloudflarewarp/actions/workflows/codacy-analysis.yml/badge.svg)](https://github.com/saltyorg/cloudflarewarp/actions/workflows/codacy-analysis.yml)
+[![Go Report Card](https://goreportcard.com/badge/github.com/saltyorg/cloudflarewarp)](https://goreportcard.com/report/github.com/saltyorg/cloudflarewarp)
+[![Build and Test Source](https://github.com/saltyorg/cloudflarewarp/actions/workflows/buildAndTest.yml/badge.svg)](https://github.com/saltyorg/cloudflarewarp/actions/workflows/buildAndTest.yml)
+[![Integration Test](https://github.com/saltyorg/cloudflarewarp/actions/workflows/prodTest.yml/badge.svg)](https://github.com/saltyorg/cloudflarewarp/actions/workflows/prodTest.yml)
 
 If Traefik is behind a Cloudflare Proxy/Tunnel, it won't be able to get the real IP from the external client as well as other information.
 
@@ -37,7 +37,7 @@ If you do not define `trustip` and `disableDefault`, it doesn't seem to load the
 experimental:
   plugins:
     cloudflarewarp:
-      moduleName: github.com/r3dlobst3r/cloudflarewarp
+      moduleName: github.com/saltyorg/cloudflarewarp
       version: v1.0.0
 ```
 
@@ -71,7 +71,7 @@ http:
 
 # Testing
 
-[https://github.com/r3dlobst3r/cloudflarewarp/tree/master/test](https://github.com/r3dlobst3r/cloudflarewarp/tree/master/test)
+[https://github.com/saltyorg/cloudflarewarp/tree/master/test](https://github.com/saltyorg/cloudflarewarp/tree/master/test)
 
 We have written the following tests in this repo:
 
